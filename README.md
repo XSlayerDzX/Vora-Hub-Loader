@@ -3,7 +3,7 @@
 Small public bootstrap for Vora Hub. It checks `game.GameId` and downloads only the protected module for the current game.
 
 ```lua
-script_key = "YOUR_KEY"
+getgenv().SCRIPT_KEY = "YOUR_KEY"
 loadstring(game:HttpGet("https://raw.githubusercontent.com/XSlayerDzX/Vora-Hub-Loader/main/loader.lua"))()
 ```
 

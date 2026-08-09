@@ -5,6 +5,10 @@ local routes = {
         name = "BloxStrike",
         url = "https://api.jnkie.com/api/v1/luascripts/public/ec45b461cd21901996061190902179fb402fd6ad59f402731914fb6750f20d7a/download",
     },
+    [66654135] = {
+        name = "Murder Mystery 2",
+        url = "https://api.jnkie.com/api/v1/luascripts/public/f6eea79053ee78022ecf46dfd6c738b3e077a91cac7c096e119dee5cca774187/download",
+    },
 }
 
 local route = routes[game.GameId]

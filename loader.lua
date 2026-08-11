@@ -9,6 +9,10 @@ local routes = {
         name = "Murder Mystery 2",
         url = "https://api.jnkie.com/api/v1/luascripts/public/f6eea79053ee78022ecf46dfd6c738b3e077a91cac7c096e119dee5cca774187/download",
     },
+    [2862098693] = {
+        name = "Project Delta",
+        url = "https://api.jnkie.com/api/v1/luascripts/public/e52d608b4c4c308fc44b4988fc39e827c4dd0d2197cdc3027dd5c3b1e2403a38/download",
+    },
 }
 
 local route = routes[game.GameId]
